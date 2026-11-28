@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="yashoob_bg">#060913</color>
+    <color name="yashoob_surface">#0D1426</color>
+    <color name="yashoob_primary">#2563EB</color>
+    <color name="yashoob_accent">#7C3AED</color>
+    <color name="ic_launcher_background">#060913</color>
+</resources>

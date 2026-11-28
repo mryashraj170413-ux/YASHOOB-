@@ -1,0 +1,36 @@
+{
+  "packageId": "com.yashoob.app",
+  "host": "ais-pre-hhc7w3lwanu4pftpfuo3f6-1021628647835.asia-east1.run.app",
+  "name": "YASHOOB",
+  "launcherName": "YASHOOB",
+  "display": "standalone",
+  "themeColor": "#060913",
+  "themeColorDark": "#060913",
+  "navigationColor": "#060913",
+  "navigationColorDark": "#060913",
+  "backgroundColor": "#060913",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://ais-pre-hhc7w3lwanu4pftpfuo3f6-1021628647835.asia-east1.run.app/pwa-512x512.png",
+  "maskableIconUrl": "https://ais-pre-hhc7w3lwanu4pftpfuo3f6-1021628647835.asia-east1.run.app/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android/yashoob-upload.keystore",
+    "alias": "yashoob-release"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://ais-pre-hhc7w3lwanu4pftpfuo3f6-1021628647835.asia-east1.run.app/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": "true",
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "minSdkVersion": 24,
+  "orientation": "default"
+}

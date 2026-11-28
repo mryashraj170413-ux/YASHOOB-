@@ -1,0 +1,8 @@
+{
+  "name": "YASHOOB",
+  "description": "Discover More. Know More. An all-in-one knowledge discovery and AI creator studio for learning daily facts, exploring grounded trends, and crafting YouTube and Instagram content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="yashoobGrad" x1="18" y1="14" x2="110" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="55%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <radialGradient id="yashoobGlow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#060913" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#060913" />
+  <circle cx="64" cy="54" r="52" fill="url(#yashoobGlow)" />
+  <path
+    d="M36 74C29.5 67 26 57.8 26 48C26 27 43 12 64 12C85 12 102 27 102 48C102 57.8 98.5 67 92 74"
+    stroke="url(#yashoobGrad)"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path
+    d="M44 36L64 62L84 36"
+    stroke="url(#yashoobGrad)"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M64 62V92"
+    stroke="url(#yashoobGrad)"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+  <circle cx="64" cy="36" r="5.5" fill="#E0F2FE" />
+  <path d="M51 101H77" stroke="#60A5FA" stroke-width="5.5" stroke-linecap="round" />
+  <path d="M55 111H73" stroke="#8B5CF6" stroke-width="5" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YASHOOB</string>
+    <string name="offline_title">No Internet Connection</string>
+    <string name="offline_body">Connect to Wi-Fi or mobile data to load YASHOOB knowledge and AI Creator Studio.</string>
+    <string name="retry_label">Try Again</string>
+</resources>

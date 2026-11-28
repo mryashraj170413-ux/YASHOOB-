@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Yashoob" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/yashoob_bg</item>
+        <item name="android:statusBarColor">@color/yashoob_bg</item>
+        <item name="android:navigationBarColor">@color/yashoob_bg</item>
+        <item name="colorPrimary">@color/yashoob_primary</item>
+        <item name="colorAccent">@color/yashoob_accent</item>
+    </style>
+
+    <style name="Theme.Yashoob.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/yashoob_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.Yashoob</item>
+    </style>
+</resources>

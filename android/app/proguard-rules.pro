@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keepclassmembers class com.yashoob.app.** { *; }
+-dontwarn android.webkit.**
